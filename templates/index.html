@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>VAGMAYA</title>
+
+	<link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+</head>
+
+<body>
+
+	<div class="container">
+
+		<h1>VAGMAYA</h1>
+
+		<h2>
+			AI Powered Sign Language Communication System
+		</h2>
+
+		<div class="main-panel">
+
+			<div class="camera-panel">
+
+				<div class="video-container">
+
+					<video
+						id="video"
+						autoplay
+						playsinline
+					></video>
+
+					<canvas
+						id="overlay"
+					></canvas>
+
+				</div>
+
+			</div>
+
+			<div class="prediction-panel">
+
+				<h3>Prediction</h3>
+
+				<div id="prediction">
+					-
+				</div>
+
+				<div id="confidence">
+					0%
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="sentence-panel">
+
+			<h3>Sentence Builder</h3>
+
+			<textarea
+				id="sentence"
+			></textarea>
+
+		</div>
+
+		<div class="controls">
+
+            <button id="addBtn">
+                Add Letter
+            </button>
+
+			<button id="spaceBtn">
+				Space
+			</button>
+
+			<button id="backspaceBtn">
+				Backspace
+			</button>
+
+			<button id="speakBtn">
+				Speak
+			</button>
+
+			<button id="clearBtn">
+				Clear
+			</button>
+
+		</div>
+
+	</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+
+	<script src="{{ url_for('static',filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
